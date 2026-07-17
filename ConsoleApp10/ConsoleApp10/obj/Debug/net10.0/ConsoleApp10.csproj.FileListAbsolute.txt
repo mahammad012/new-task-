@@ -1,0 +1,14 @@
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/bin/Debug/net10.0/ConsoleApp10
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/bin/Debug/net10.0/ConsoleApp10.deps.json
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/bin/Debug/net10.0/ConsoleApp10.runtimeconfig.json
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/bin/Debug/net10.0/ConsoleApp10.dll
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/bin/Debug/net10.0/ConsoleApp10.pdb
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/obj/Debug/net10.0/ConsoleApp10.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/obj/Debug/net10.0/ConsoleApp10.AssemblyInfoInputs.cache
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/obj/Debug/net10.0/ConsoleApp10.AssemblyInfo.cs
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/obj/Debug/net10.0/ConsoleApp10.csproj.CoreCompileInputs.cache
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/obj/Debug/net10.0/ConsoleApp10.dll
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/obj/Debug/net10.0/refint/ConsoleApp10.dll
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/obj/Debug/net10.0/ConsoleApp10.pdb
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/obj/Debug/net10.0/ConsoleApp10.genruntimeconfig.cache
+/Users/mahammad/Desktop/Code Academy/ConsoleApp10/ConsoleApp10/obj/Debug/net10.0/ref/ConsoleApp10.dll
